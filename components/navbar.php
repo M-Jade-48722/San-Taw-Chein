@@ -1,0 +1,9 @@
+<div id="closer" class="ri-close-line hidden fixed top-[66px] left-4 lg:left-10 z-[60] w-8 h-8 leading-8 text-center rounded-full bg-[#C5A059] text-[#062316] hover:bg-[#0A3622] hover:text-white hover:rotate-90 cursor-pointer text-lg font-bold shadow-lg ring-2 ring-white transition-all duration-200"></div>
+<nav class="navbar fixed top-[76px] left-6 lg:left-12 z-50 w-60 p-2.5 rounded-2xl flex flex-col gap-1 bg-white/95 backdrop-blur-xl border border-slate-200/90 shadow-[0_20px_40px_-15px_rgba(10,54,34,0.28)] opacity-0 scale-95 -translate-y-2 pointer-events-none [&.active]:opacity-100 [&.active]:scale-100 [&.active]:translate-y-0 [&.active]:pointer-events-auto transition-all duration-200 ease-out origin-top-left">
+    <a href="index.php" class="capitalize text-sm font-semibold tracking-wide text-slate-700 hover:text-white hover:bg-[#0A3622] py-2.5 px-4 rounded-xl transition-all duration-150">home</a>
+    <a href="shop.php" class="capitalize text-sm font-semibold tracking-wide text-slate-700 hover:text-white hover:bg-[#0A3622] py-2.5 px-4 rounded-xl transition-all duration-150">shop</a>
+    <a href="about.php" class="capitalize text-sm font-semibold tracking-wide text-slate-700 hover:text-white hover:bg-[#0A3622] py-2.5 px-4 rounded-xl transition-all duration-150">about</a>
+    <a href="team.php" class="capitalize text-sm font-semibold tracking-wide text-slate-700 hover:text-white hover:bg-[#0A3622] py-2.5 px-4 rounded-xl transition-all duration-150">team</a>
+    <a href="blog.php" class="capitalize text-sm font-semibold tracking-wide text-slate-700 hover:text-white hover:bg-[#0A3622] py-2.5 px-4 rounded-xl transition-all duration-150">blog</a>
+    <a href="contact.php" class="capitalize text-sm font-semibold tracking-wide text-slate-700 hover:text-white hover:bg-[#0A3622] py-2.5 px-4 rounded-xl transition-all duration-150">contact</a>
+</nav>
